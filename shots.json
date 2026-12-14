@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=28" },
+  { "name": "2-fight-point.jpg", "query": "?shot=fight&seed=28" },
+  { "name": "3-shop-ledger.jpg", "query": "?shot=shop&seed=6" },
+  { "name": "4-night-hollow.jpg", "query": "?shot=night&seed=6" }
+]
